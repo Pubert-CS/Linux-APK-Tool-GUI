@@ -1,0 +1,3 @@
+/home/pubert/Desktop/Stuff/VSCode/LinuxAPKToolGUI/build/CMakeFiles/LinuxAPKToolGUI.dir
+/home/pubert/Desktop/Stuff/VSCode/LinuxAPKToolGUI/build/CMakeFiles/edit_cache.dir
+/home/pubert/Desktop/Stuff/VSCode/LinuxAPKToolGUI/build/CMakeFiles/rebuild_cache.dir
