@@ -219,7 +219,7 @@ int main(int argc, char** argv)
             std::stringstream ss;
             ss << "java -jar \"" << uberSignerPath << "\" -a \"" << recompiledRoot
                << "\" --ks \"" << keystorePath << "\" --ksAlias " << keystoreAlias
-               << " --ksPass pass:" << keystorePass;
+               << " --ksPass " << keystorePass << " --ksKeyPass " << keystorePass << " --allowResign --overwrite";
             RunCommandAsync(ss.str());
         }
 
